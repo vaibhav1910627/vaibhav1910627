@@ -9,8 +9,8 @@
 - ⚡ Fun fact: 1 GB = 1000 MB and 1 GiB = 1024 MiB
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/vaibhav-goel-7b66913a2/) 
-[![Medium](https://img.shields.io/badge/Medium-%230077B5.svg?logo=linkedin&logoColor=white)](https://medium.com/@vv0106)
+([![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/vaibhav-goel-7b66913a2/))
+([![Medium](https://img.shields.io/badge/Medium-%230077B5.svg?logo=medium&logoColor=white)](https://medium.com/@vv0106))
 
 
 # 💻 Tech Stack:

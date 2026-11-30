@@ -22,4 +22,4 @@ Software developer focused on building **native Android applications** and **pro
 ### 🚀 Featured Work
 
 - **[Aria-agentic-commerce](https://github.com/vaibhav1910627/Aria-agentic-commerce)** — Agentic AI commerce backend built with FastAPI, Gemini & PostgreSQL featuring sub-400ms semantic product search, human-in-the-loop approval gates, and idempotent Razorpay webhook processing.
-- **[ResumeBuilderApp](https://github.com/vaibhav1910627/Aria-agentic-commerce)** — Offline-first Android resume generator built with Kotlin, Jetpack Compose & Firebase with a multi-profile draft manager and real-time ATS scoring engine.
+- **[ResumeBuilderApp](https://github.com/vaibhav1910627/ResumeBuilderApp)** — Offline-first Android resume generator built with Kotlin, Jetpack Compose & Firebase with a multi-profile draft manager and real-time ATS scoring engine.
